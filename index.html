@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Animaux</title>
+    </head>
+    <body>
+        <div>
+            <h3>Votre animal</h3>
+            <form action="">
+                <label for="name">Son nom: </label>
+                <input type="text" name="name" id="name" /><br />
+                <label for="race">Sa race: </label>
+                <input type="text" name="race" id="race" /><br />
+                <label for="vole">Vole t'il?</label>
+                <input type="checkbox" name="vole" id="vole" /><br />
+                <button type="submit" id="btn-submit">Envoyer</button>
+            </form>
+        </div>
+        <br />
+        <div id="div-error"></div>
+        <div>
+            <h3>Liste des animaux</h3>
+            <div id="div-affichage"></div>
+        </div>
+        <div>
+            <button type="button" id="btn-clear">Vider mémoire</button>
+            <button type="button" id="btn-removeId">Retirer l'animal à l'ID:</button>
+            <input type="number" name="removeIdNumber" id="removeIdNumber" />
+        </div>
+
+        <script type="module" src="/js/script.js"></script>
+    </body>
+</html>
